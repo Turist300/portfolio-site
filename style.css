@@ -133,7 +133,7 @@ input, textarea{
     }
 }
 /* Планшеты */
-@media (min-width:768px) and (min-width: 1023px){
+@media (min-width:768px) and (max-width: 1023px){
     .projects-grid {
         grid-template-columns: repeat(2, 1fr);
     }
